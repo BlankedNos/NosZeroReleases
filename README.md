@@ -1,0 +1,2 @@
+# NosZeroReleases
+Open for all
