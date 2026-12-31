@@ -27,7 +27,7 @@ NosZero spielt deine Charaktere: auf mehreren Spielclients gleichzeitig, mit eig
 - **Farming:** Autoquest, Fishing, Minigames, Mobbing, Pet DEF Training, Pet Trainer
 - **Combat:** Raids, Team Arena
 - **Utility:** Auto Use, Event Timers, Extended Options, Miniland Buffer, Packet Recorder, Trading, Warnings
-- Oberfläche auf Deutsch, Englisch, Türkisch und Tschechisch
+- Oberfläche auf Deutsch, Englisch, Türkisch und Tschechisch und jede Sprache die angefragt wird.
 
 **So geht es los**
 
@@ -47,7 +47,7 @@ NosZero plays your characters: on several game clients at once, with your own ro
 - **Farming:** Autoquest, Fishing, Minigames, Mobbing, Pet DEF Training, Pet Trainer
 - **Combat:** Raids, Team Arena
 - **Utility:** Auto Use, Event Timers, Extended Options, Miniland Buffer, Packet Recorder, Trading, Warnings
-- Available in German, English, Turkish and Czech
+- Available in German, English, Turkish and Czech and any language that is requested.
 
 **Getting started**
 
